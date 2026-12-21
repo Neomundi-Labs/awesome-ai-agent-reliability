@@ -6,7 +6,7 @@
 
 A demo agent works once. A production agent has to survive retries, timeouts, flaky tools and model changes without double-charging a customer or silently drifting. This list covers the open-source projects that make that possible, from durable execution engines to eval frameworks and tracing.
 
-**71 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
+**72 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -107,6 +107,7 @@ See every LLM call, tool call and cost in production.
 - [langtrace](https://github.com/Scale3-Labs/langtrace) - OpenTelemetry-based end-to-end observability for LLM apps.
 - [agent-prism](https://github.com/evilmartians/agent-prism) - React components for visualizing agent traces.
 - [tracegraph-ai](https://github.com/karthikrshet/tracegraph-ai) - Builds a Neo4j evidence graph from traces, logs and test results to explain failures.
+- [RagaAI-Catalyst](https://github.com/raga-ai-hub/RagaAI-Catalyst) - SDK for agent observability, tracing and evaluation.
 
 **[Back to top](#contents)**
 
