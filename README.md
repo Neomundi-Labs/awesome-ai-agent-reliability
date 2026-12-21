@@ -1,0 +1,152 @@
+# Awesome AI Agent Reliability [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
+> A curated list of open-source tools for making AI agents reliable in production: durable execution, exactly-once tool calls, evaluation, benchmarks, tracing and structured output.
+
+[![GitHub stars](https://img.shields.io/github/stars/karthikrshet/awesome-ai-agent-reliability?style=flat)](https://github.com/karthikrshet/awesome-ai-agent-reliability/stargazers) [![Last commit](https://img.shields.io/github/last-commit/karthikrshet/awesome-ai-agent-reliability)](https://github.com/karthikrshet/awesome-ai-agent-reliability/commits) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
+
+A demo agent works once. A production agent has to survive retries, timeouts, flaky tools and model changes without double-charging a customer or silently drifting. This list covers the open-source projects that make that possible, from durable execution engines to eval frameworks and tracing.
+
+**55 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
+
+## Contents
+
+- [Exactly-Once and Durable Execution](#exactly-once-and-durable-execution)
+- [Agent Frameworks with State and Control](#agent-frameworks-with-state-and-control)
+- [Evaluation Frameworks](#evaluation-frameworks)
+- [Benchmarks](#benchmarks)
+- [Observability and Tracing](#observability-and-tracing)
+- [Regression Testing and CI](#regression-testing-and-ci)
+- [Structured Output](#structured-output)
+- [Related Lists](#related-lists)
+- [More Awesome Lists](#more-awesome-lists)
+- [Contributing](#contributing)
+
+## Exactly-Once and Durable Execution
+
+Make long-running agent work survive crashes and retries without repeating side effects.
+
+- [ekam](https://github.com/karthikrshet/ekam) - MCP proxy that dedupes retried write tool calls so each side effect happens once per intent.
+- [temporal](https://github.com/temporalio/temporal) - Durable execution platform for long-running, fault-tolerant workflows.
+- [restate](https://github.com/restatedev/restate) - Platform for resilient applications that tolerate infrastructure faults.
+- [dbos-transact-py](https://github.com/dbos-inc/dbos-transact-py) - Durable Python workflows backed by Postgres.
+- [inngest](https://github.com/inngest/inngest) - Workflow orchestration with durable step functions for AI workflows.
+- [conductor](https://github.com/conductor-oss/conductor) - Open-source durable workflow and agent orchestration.
+- [workflow](https://github.com/TanStack/workflow) - Type-safe durable execution with resumable runs for TypeScript.
+- [workflow](https://github.com/durable-workflow/workflow) - Long-running persistent workflows with retries.
+- [inferable](https://github.com/inferablehq/inferable) - Reliable AI workflows with human-in-the-loop and durable execution.
+
+**[Back to top](#contents)**
+
+## Agent Frameworks with State and Control
+
+Frameworks that give you explicit control over state, retries and handoffs.
+
+- [langgraph](https://github.com/langchain-ai/langgraph) - Graph-based framework for stateful, resilient agents.
+- [openai-agents-python](https://github.com/openai/openai-agents-python) - Lightweight framework for multi-agent workflows with guardrails and tracing.
+- [pydantic-ai](https://github.com/pydantic/pydantic-ai) - Type-safe Python agent framework from the Pydantic team.
+- [adk-python](https://github.com/google/adk-python) - Google's code-first toolkit for building, evaluating and deploying agents.
+- [dspy](https://github.com/stanfordnlp/dspy) - Program language models with optimizable modules instead of fragile prompts.
+
+**[Back to top](#contents)**
+
+## Evaluation Frameworks
+
+Measure whether your agent actually does the job, and catch regressions.
+
+- [agent-reliability](https://github.com/karthikrshet/agent-reliability) - Reliability platform for tool-using agents with stateful evals, fault injection and CI gates.
+- [promptfoo](https://github.com/promptfoo/promptfoo) - Test prompts, agents and RAG with assertions and model comparisons.
+- [deepeval](https://github.com/confident-ai/deepeval) - Pytest-style LLM evaluation framework.
+- [evals](https://github.com/openai/evals) - Framework and registry of benchmarks for evaluating LLM systems.
+- [inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai) - UK AISI framework for large language model evaluations.
+- [opik](https://github.com/comet-ml/opik) - Debug, evaluate and monitor LLM apps, RAG and agent workflows.
+- [giskard-oss](https://github.com/Giskard-AI/giskard-oss) - Evaluation and testing library for LLM agents.
+- [trulens](https://github.com/truera/trulens) - Evaluation and tracking for LLM experiments and agents.
+- [mlflow](https://github.com/mlflow/mlflow) - Open-source platform to debug, evaluate and monitor agents and models.
+- [OpenJudge](https://github.com/agentscope-ai/OpenJudge) - Unified framework for holistic evaluation and quality rewards.
+- [ASSERT](https://github.com/responsibleai/ASSERT) - Requirement-driven evaluation harness for agents and LLM apps.
+- [SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) - Evaluates agent skills and plugins with quality gates and security checks.
+
+**[Back to top](#contents)**
+
+## Benchmarks
+
+Shared tasks for comparing agents and models.
+
+- [SWE-bench](https://github.com/SWE-bench/SWE-bench) - Can models resolve real GitHub issues?
+- [tau-bench](https://github.com/sierra-research/tau-bench) - Tool-agent-user benchmark for customer-service style agents.
+- [AgentBench](https://github.com/THUDM/AgentBench) - Benchmark for evaluating LLMs as agents across environments.
+- [AgentBoard](https://github.com/hkust-nlp/AgentBoard) - Analytical evaluation board for multi-turn agents.
+- [agentdojo](https://github.com/ethz-spylab/agentdojo) - Measures agent robustness against prompt-injection attacks.
+- [AutomationBench](https://github.com/zapier/AutomationBench) - Benchmark for agents on realistic business workflows.
+- [ClawBench](https://github.com/TIGER-AI-Lab/ClawBench) - Benchmark for browser agents on everyday tasks.
+- [MemoryAgentBench](https://github.com/HUST-AI-HYZ/MemoryAgentBench) - Evaluates memory in agents over multi-turn interactions.
+- [ParseBench](https://github.com/run-llama/ParseBench) - Document parsing benchmark for AI agents.
+
+**[Back to top](#contents)**
+
+## Observability and Tracing
+
+See every LLM call, tool call and cost in production.
+
+- [langfuse](https://github.com/langfuse/langfuse) - Open-source LLM engineering platform with tracing, evals and prompt management.
+- [phoenix](https://github.com/Arize-ai/phoenix) - AI observability and evaluation built on OpenTelemetry.
+- [helicone](https://github.com/Helicone/helicone) - LLM observability with one line of code.
+- [openllmetry](https://github.com/traceloop/openllmetry) - OpenTelemetry-based observability for LLM apps.
+- [openlit](https://github.com/openlit/openlit) - OpenTelemetry-native agent and LLM observability with evals and guardrails.
+- [agentops](https://github.com/AgentOps-AI/agentops) - SDK for agent monitoring, cost tracking and benchmarking.
+- [langwatch](https://github.com/langwatch/langwatch) - Agent observability and evals for AI platform teams.
+- [langtrace](https://github.com/Scale3-Labs/langtrace) - OpenTelemetry-based end-to-end observability for LLM apps.
+- [agent-prism](https://github.com/evilmartians/agent-prism) - React components for visualizing agent traces.
+
+**[Back to top](#contents)**
+
+## Regression Testing and CI
+
+Turn production failures into tests that block bad merges.
+
+- [Tracely-ai](https://github.com/Jwuthri/Tracely-ai) - Trace-native CI that turns production agent failures into regression tests.
+- [agent-trace](https://github.com/Siddhant-K-code/agent-trace) - Shows what a coding agent's session did and did not prove before you merge.
+- [failproofai](https://github.com/FailproofAI/failproofai) - Observability and policy enforcement for agent harnesses.
+- [runbook-ai](https://github.com/karthikrshet/runbook-ai) - Turns operational runbooks into evidence-gated agent workflows.
+
+**[Back to top](#contents)**
+
+## Structured Output
+
+Get valid, typed output from models every time.
+
+- [instructor](https://github.com/567-labs/instructor) - Structured outputs for LLMs using Pydantic models.
+- [outlines](https://github.com/dottxt-ai/outlines) - Guaranteed structured generation with constrained decoding.
+- [guidance](https://github.com/guidance-ai/guidance) - Language for constraining and controlling model output.
+- [baml](https://github.com/BoundaryML/baml) - Programming language for typed LLM functions and agents.
+- [llm-structured-output-benchmarks](https://github.com/stephenleo/llm-structured-output-benchmarks) - Benchmarks for structured output frameworks.
+
+**[Back to top](#contents)**
+
+## Related Lists
+
+- [awesome-evals](https://github.com/benchflow-ai/awesome-evals) - Resources for building and evaluating AI agents.
+- [Awesome-Agent-Harness](https://github.com/Gloriaameng/Awesome-Agent-Harness) - Survey and references on LLM agent harnesses.
+
+**[Back to top](#contents)**
+
+## More Awesome Lists
+
+Other curated lists from the same maintainer:
+
+- [Awesome MCP Security](https://github.com/karthikrshet/awesome-mcp-security) - open-source tools, scanners, gateways, guardrails and guides for securing Model Context Protocol (MCP) servers, AI agents and agent skills.
+- [Awesome Claude Skills](https://github.com/karthikrshet/awesome-claude-skills) - Claude skills, Claude Code plugins and agent skills (SKILL.md) for engineering, design, writing, marketing, research, security and fundraising.
+- [Awesome Coding Agents](https://github.com/karthikrshet/awesome-coding-agents) - open-source AI coding agents, terminal agents, IDE agents, autonomous SWE agents, harnesses, code-context tools and benchmarks.
+- [Awesome Indian Payments](https://github.com/karthikrshet/awesome-indian-payments) - open-source SDKs, tools and resources for building payments in India.
+
+## Contributing
+
+Know a project that belongs here? Pull requests are welcome. Read the [contributing guide](CONTRIBUTING.md) first, then add one line in the right section.
+
+Found a broken link or an archived project? [Open an issue](https://github.com/karthikrshet/awesome-ai-agent-reliability/issues/new/choose).
+
+## License
+
+[![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](LICENSE)
+
+Curated by [Karthik Rajesh Shet](https://github.com/karthikrshet) ([karthikshet.com](https://karthikshet.com)). To the extent possible under law, the curator has waived all copyright to this list.
