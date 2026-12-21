@@ -6,7 +6,7 @@
 
 A demo agent works once. A production agent has to survive retries, timeouts, flaky tools and model changes without double-charging a customer or silently drifting. This list covers the open-source projects that make that possible, from durable execution engines to eval frameworks and tracing.
 
-**66 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
+**67 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -37,6 +37,7 @@ Make long-running agent work survive crashes and retries without repeating side 
 - [workflow](https://github.com/TanStack/workflow) - Type-safe durable execution with resumable runs for TypeScript.
 - [workflow](https://github.com/durable-workflow/workflow) - Long-running persistent workflows with retries.
 - [inferable](https://github.com/inferablehq/inferable) - Reliable AI workflows with human-in-the-loop and durable execution.
+- [workflowbuilder](https://github.com/synergycodes/workflowbuilder) - White-label React workflow builder with durable execution on Temporal and human approvals.
 
 **[Back to top](#contents)**
 
