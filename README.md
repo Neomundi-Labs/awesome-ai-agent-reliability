@@ -6,7 +6,7 @@
 
 A demo agent works once. A production agent has to survive retries, timeouts, flaky tools and model changes without double-charging a customer or silently drifting. This list covers the open-source projects that make that possible, from durable execution engines to eval frameworks and tracing.
 
-**67 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
+**68 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -51,6 +51,7 @@ Frameworks that give you explicit control over state, retries and handoffs.
 - [adk-python](https://github.com/google/adk-python) - Google's code-first toolkit for building, evaluating and deploying agents.
 - [dspy](https://github.com/stanfordnlp/dspy) - Program language models with optimizable modules instead of fragile prompts.
 - [kaegis-ai](https://github.com/karthikrshet/kaegis-ai) - Open enterprise AI operating system for building, deploying and governing AI applications.
+- [adk-go](https://github.com/google/adk-go) - Google's code-first Go toolkit for building and evaluating agents.
 
 **[Back to top](#contents)**
 
