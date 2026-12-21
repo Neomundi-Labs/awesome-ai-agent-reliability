@@ -6,7 +6,7 @@
 
 A demo agent works once. A production agent has to survive retries, timeouts, flaky tools and model changes without double-charging a customer or silently drifting. This list covers the open-source projects that make that possible, from durable execution engines to eval frameworks and tracing.
 
-**55 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
+**66 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -16,6 +16,9 @@ A demo agent works once. A production agent has to survive retries, timeouts, fl
 - [Benchmarks](#benchmarks)
 - [Observability and Tracing](#observability-and-tracing)
 - [Regression Testing and CI](#regression-testing-and-ci)
+- [Self-Healing Operations](#self-healing-operations)
+- [Reference Agents](#reference-agents)
+- [Verifiable and Neuro-Symbolic Decisions](#verifiable-and-neuro-symbolic-decisions)
 - [Structured Output](#structured-output)
 - [Related Lists](#related-lists)
 - [More Awesome Lists](#more-awesome-lists)
@@ -46,6 +49,7 @@ Frameworks that give you explicit control over state, retries and handoffs.
 - [pydantic-ai](https://github.com/pydantic/pydantic-ai) - Type-safe Python agent framework from the Pydantic team.
 - [adk-python](https://github.com/google/adk-python) - Google's code-first toolkit for building, evaluating and deploying agents.
 - [dspy](https://github.com/stanfordnlp/dspy) - Program language models with optimizable modules instead of fragile prompts.
+- [kaegis-ai](https://github.com/karthikrshet/kaegis-ai) - Open enterprise AI operating system for building, deploying and governing AI applications.
 
 **[Back to top](#contents)**
 
@@ -97,6 +101,7 @@ See every LLM call, tool call and cost in production.
 - [langwatch](https://github.com/langwatch/langwatch) - Agent observability and evals for AI platform teams.
 - [langtrace](https://github.com/Scale3-Labs/langtrace) - OpenTelemetry-based end-to-end observability for LLM apps.
 - [agent-prism](https://github.com/evilmartians/agent-prism) - React components for visualizing agent traces.
+- [tracegraph-ai](https://github.com/karthikrshet/tracegraph-ai) - Builds a Neo4j evidence graph from traces, logs and test results to explain failures.
 
 **[Back to top](#contents)**
 
@@ -108,6 +113,36 @@ Turn production failures into tests that block bad merges.
 - [agent-trace](https://github.com/Siddhant-K-code/agent-trace) - Shows what a coding agent's session did and did not prove before you merge.
 - [failproofai](https://github.com/FailproofAI/failproofai) - Observability and policy enforcement for agent harnesses.
 - [runbook-ai](https://github.com/karthikrshet/runbook-ai) - Turns operational runbooks into evidence-gated agent workflows.
+
+**[Back to top](#contents)**
+
+## Self-Healing Operations
+
+Agents that detect failures and recover services on their own.
+
+- [aegisheal](https://github.com/karthikrshet/aegisheal) - Monitors services, finds the root cause with an AI agent and auto-recovers with restart or rollback.
+
+**[Back to top](#contents)**
+
+## Reference Agents
+
+Open-source agents built with production guardrails you can study and reuse.
+
+- [Paylane-Support-Agent](https://github.com/karthikrshet/Paylane-Support-Agent) - Payments support agent for refunds, verification and escalations, with a code-level policy guard.
+- [gp-support-agent](https://github.com/karthikrshet/gp-support-agent) - Deterministic RAG plus agent architecture built with LangChain and LangGraph.
+- [Errand-Agent](https://github.com/karthikrshet/Errand-Agent) - Chat agent that books home-service errands and asks only for what it needs.
+- [Career-Agents](https://github.com/karthikrshet/Career-Agents) - Multi-agent career platform with an MCP server and token-efficient routing.
+
+**[Back to top](#contents)**
+
+## Verifiable and Neuro-Symbolic Decisions
+
+Combine ML with deterministic rules so every decision can be explained and checked.
+
+- [NeuroSymbolic-AI](https://github.com/karthikrshet/NeuroSymbolic-AI) - Neuro-symbolic multi-agent platform with calibrated models, forward-chaining rules and SHAP explanations.
+- [symbolic-neural-risk-platform](https://github.com/karthikrshet/symbolic-neural-risk-platform) - Hybrid decision support that pairs deep learning with deterministic symbolic logic.
+- [A-Hybrid-Symbolic-Neural-Framework-for-Interpretable-Decision-Support](https://github.com/karthikrshet/A-Hybrid-Symbolic-Neural-Framework-for-Interpretable-Decision-Support) - Multi-domain neuro-symbolic decision support with interpretable answers.
+- [Robust-Learning](https://github.com/karthikrshet/Robust-Learning) - Methods for training reliable models from noisy labels.
 
 **[Back to top](#contents)**
 
