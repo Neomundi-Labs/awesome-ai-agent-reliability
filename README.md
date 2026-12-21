@@ -6,7 +6,7 @@
 
 A demo agent works once. A production agent has to survive retries, timeouts, flaky tools and model changes without double-charging a customer or silently drifting. This list covers the open-source projects that make that possible, from durable execution engines to eval frameworks and tracing.
 
-**73 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
+**74 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -120,6 +120,7 @@ Turn production failures into tests that block bad merges.
 - [agent-trace](https://github.com/Siddhant-K-code/agent-trace) - Shows what a coding agent's session did and did not prove before you merge.
 - [failproofai](https://github.com/FailproofAI/failproofai) - Observability and policy enforcement for agent harnesses.
 - [runbook-ai](https://github.com/karthikrshet/runbook-ai) - Turns operational runbooks into evidence-gated agent workflows.
+- [ratel](https://github.com/ratel-ai/ratel) - Reads every agent run, finds what breaks and proposes a tested fix.
 
 **[Back to top](#contents)**
 
