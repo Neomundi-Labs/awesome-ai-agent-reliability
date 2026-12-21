@@ -6,7 +6,7 @@
 
 A demo agent works once. A production agent has to survive retries, timeouts, flaky tools and model changes without double-charging a customer or silently drifting. This list covers the open-source projects that make that possible, from durable execution engines to eval frameworks and tracing.
 
-**69 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
+**70 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -72,6 +72,7 @@ Measure whether your agent actually does the job, and catch regressions.
 - [ASSERT](https://github.com/responsibleai/ASSERT) - Requirement-driven evaluation harness for agents and LLM apps.
 - [SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) - Evaluates agent skills and plugins with quality gates and security checks.
 - [future-agi](https://github.com/future-agi/future-agi) - End-to-end platform for tracing, evals, simulations and guardrails.
+- [claw-eval](https://github.com/claw-eval/claw-eval) - Evaluation harness for LLM agents with human-verified tasks.
 
 **[Back to top](#contents)**
 
